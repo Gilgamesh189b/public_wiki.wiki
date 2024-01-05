@@ -1,3 +1,8 @@
+## Write file without permisission
+
+```
+:w !sudo tee %
+```
 ## YouCompleteMe plugin for vim
 
 - https://github.com/junegunn/vim-plug
