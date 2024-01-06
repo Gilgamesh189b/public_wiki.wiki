@@ -1,0 +1,2 @@
+* [Is it possible to run one logrotate check manually?](https://stackoverflow.com/questions/2117771/is-it-possible-to-run-one-logrotate-check-manually)
+* [logrotate advanced date in daily rotations](https://serverfault.com/questions/684009/logrotate-advanced-date-in-daily-rotations)
