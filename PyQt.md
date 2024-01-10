@@ -1,1 +1,1 @@
-[PyQT Basic Tutorial](https://pythonprogramming.net/basic-gui-pyqt-tutorial/)
+[PyQT Basic Tutorial](https://pythonprogramming.net/basic-gui-pyqt-tutorial/) &mdash; this tutorial uses Qt4 which is not supported in Ubuntu 22.04. 
